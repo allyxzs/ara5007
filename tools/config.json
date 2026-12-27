@@ -1,0 +1,33 @@
+{
+ "n": 5007,
+ "name": "Stop Motion Chronicler",
+ "function": "stop motion chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#ef476f",
+ "layout": "reel",
+ "port": 50070,
+ "defaults": [
+  26.0,
+  6.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.5,
+  2.79,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (stop-motion shots)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"38\" r=\"16\" fill=\"none\" stroke=\"#ef476f\" stroke-width=\"6\"/><path d=\"M60 54 v24 M38 66 h44 M60 78 l-16 24 M60 78 l16 24 M28 30 l8 8 M92 30 l-8 8\" stroke=\"#ef476f\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
